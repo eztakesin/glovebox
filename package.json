@@ -1,0 +1,18 @@
+{
+  "name": "glovebox-audit",
+  "version": "0.1.0",
+  "description": "Inspect a recruiter's take-home repository without running it. Static signals plus an investigating agent on Nebius Token Factory, with every quoted line checked against the file.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20.10" },
+  "bin": { "glovebox": "bin/glovebox.mjs" },
+  "scripts": {
+    "test": "node --test",
+    "scan": "node bin/glovebox.mjs scan",
+    "bench": "node bin/glovebox.mjs bench",
+    "doctor": "node bin/glovebox.mjs doctor"
+  },
+  "files": ["bin", "src", "samples", "README.md", "LICENSE"],
+  "keywords": ["security", "supply-chain", "nebius", "token-factory", "agent", "malware", "interview"],
+  "dependencies": {}
+}
